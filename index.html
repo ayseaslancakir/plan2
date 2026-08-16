@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verimli Ders Çalışma Teknikleri — Karar Listesi</title>
+<style>
+  :root {
+    --bg: #f5f7fa;
+    --card: #ffffff;
+    --ink: #1f2937;
+    --muted: #6b7280;
+    --accent: #4f46e5;
+    --accent-2: #7c3aed;
+    --border: #e5e7eb;
+    --chip-bg: #eef2ff;
+    --chip-ink: #4338ca;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+  }
+
+  .hero {
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #a855f7 100%);
+    color: #fff;
+    padding: 48px 24px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  .hero p {
+    margin: 12px 0 0;
+    opacity: 0.9;
+    font-size: 1.05rem;
+  }
+
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px;
+  }
+
+  .category-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 28px 0 12px;
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+
+  .category-head .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 14px;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(79,70,229,0.12);
+  }
+
+  .card .num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--chip-bg);
+    color: var(--chip-ink);
+    font-weight: 700;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+  }
+
+  .card .title {
+    font-weight: 600;
+    font-size: 1rem;
+  }
+
+  .card .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+  }
+
+  .chip {
+    font-size: 0.78rem;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  .chip.who { background: #ecfdf5; color: #047857; }
+  .chip.when { background: #fef3c7; color: #b45309; }
+
+  .footer {
+    text-align: center;
+    padding: 32px 24px;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  @media print {
+    body { background: #fff; }
+    .hero { background: #4f46e5 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .card { box-shadow: none; }
+    .card:hover { transform: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>📚</h1> Verimli Ders Çalışma Teknikleri</h1>
+  <p>Uygulanabilir Karar Listesi — Kim &amp; Ne Zaman</p>
+</div>
+
+<div class="container">
+
+  <div class="category-head"><span class="dot"></span> Zaman ve Planlama</div>
+  <div class="grid">
+    <div class="card"><div class="num">18</div><div class="title">Çalışmadan önce o oturumun amacını/hedefini belirlemek</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Her çalışmada, bugünden itibaren</span></div></div>
+    <div class="card"><div class="num">1</div><div class="title">Haftalık planı hazırlayıp görünür bir yere asmak</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Bu akşam</span></div></div>
+    <div class="card"><div class="num">2</div><div class="title">Zor dersleri en verimli saatlere yerleştirmek</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Plan hazırlanırken (bu akşam)</span></div></div>
+    <div class="card"><div class="num">4</div><div class="title">Günlük / haftalık / aylık tekrarları plana eklemek</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Bu akşam planda</span></div></div>
+    <div class="card"><div class="num">16</div><div class="title">Uzun aralıksız çalışmak yerine mola vererek çalışmak (45 dk + mola)</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Bugünden itibaren her çalışmada</span></div></div>
+    <div class="card"><div class="num">14</div><div class="title">Çalışmayı ertelemeyi bırakmak</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Bugünden itibaren</span></div></div>
+    <div class="card"><div class="num">15</div><div class="title">Çalışma saatinde gelen çağrılara "hayır" diyebilmek</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Bu haftadan itibaren</span></div></div>
+  </div>
+
+  <div class="category-head"><span class="dot" style="background:#0ea5e9"></span> Çalışma Ortamı</div>
+  <div class="grid">
+    <div class="card"><div class="num">5</div><div class="title">Çalışma masasını ve odasını düzenlemek</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Bugün</span></div></div>
+    <div class="card"><div class="num">6</div><div class="title">Çalışırken telefonu/teknolojik aletleri uzak tutmak</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">İlk çalışmadan itibaren (bugün)</span></div></div>
+    <div class="card"><div class="num">7</div><div class="title">Çalışma sırasında müzik dinlemeyi bırakmak</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Bugünden itibaren</span></div></div>
+    <div class="card"><div class="num">13</div><div class="title">Uzanarak/yatarak ders çalışmayı bırakmak</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">İlk çalışmadan itibaren</span></div></div>
+    <div class="card"><div class="num">19</div><div class="title">Çalışma sırasında hayal kurmayı bırakıp dikkati konuya vermek</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Bugünden itibaren</span></div></div>
+  </div>
+
+  <div class="category-head"><span class="dot" style="background:#10b981"></span> Çalışma Yöntemi</div>
+  <div class="grid">
+    <div class="card"><div class="num">8</div><div class="title">Renkli kalem, şekil ve görsellerle not tutmak</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Bugünden itibaren her çalışmada</span></div></div>
+    <div class="card"><div class="num">11</div><div class="title">Bir konuyu bitirmeden diğerine geçmemek</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Bugünden itibaren her çalışmada</span></div></div>
+    <div class="card"><div class="num">12</div><div class="title">Zorlanılan/sevilmeyen derslerden kaçınmamak, düzenli çalışmak</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Bu haftadan itibaren</span></div></div>
+    <div class="card"><div class="num">3</div><div class="title">Yatmadan önce 10 dakika kısa tekrar yapmak</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Her gün, bu geceden itibaren</span></div></div>
+  </div>
+
+  <div class="category-head"><span class="dot" style="background:#f59e0b"></span> Ders İçi Katılım</div>
+  <div class="grid">
+    <div class="card"><div class="num">9</div><div class="title">Anlaşılmayan yeri öğretmene sormak ve derse katılmak</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Sıradaki her derste</span></div></div>
+    <div class="card"><div class="num">10</div><div class="title">Dersten önce ders/yardımcı/kaynak kitaplardan hazırlık yapmak</div><div class="meta"><span class="chip who">Öğrenci</span><span class="chip when">Her ders öncesi, yarından itibaren</span></div></div>
+  </div>
+
+</div>
+
+<div class="footer">
+  18 karar · Yüksek verimli bir çalışma düzeni için hazırlanmıştır.
+</div>
+
+</body>
+</html>
